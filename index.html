@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <div class="banner">
+        <div class="navbar">
+            <h2 class="logo-title">📚 Smart Study Planner</h2>
+            <ul>
+                <li><a href="index.html">🏠 DASHBOARD</a></li>
+                <li><a href="jadwal.html">📅 JADWAL</a></li>
+                <li><a href="tugas.html">✅ TUGAS</a></li>
+                <li><a href="catatan.html">📝 CATATAN</a></li>
+            </ul>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="content">
+            <h1>SMART STUDY PLANNER</h1>
+            <p>Atur Jadwal Kuliah, Kelola Tugas, dan Catat Materi Belajar</p>
+            <div class="btn-group">
+                <button type="button" onclick="window.location='jadwal.html'">
+                    <span></span>📅 ATUR JADWAL
+                </button>
+                <button type="button" onclick="window.location='tugas.html'">
+                    <span></span>✅ LIHAT TUGAS
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ringkasan Dashboard -->
+    <div class="dashboard-summary">
+        <div class="summary-card">
+            <h3>📅 Hari Ini</h3>
+            <p id="todayDate"></p>
+            <p id="todaySchedule">Belum ada jadwal</p>
+        </div>
+        <div class="summary-card">
+            <h3>✅ Tugas Belum Selesai</h3>
+            <p id="pendingTasks">0</p>
+            <button onclick="window.location='tugas.html'">Kelola Tugas →</button>
+        </div>
+        <div class="summary-card">
+            <h3>📝 Total Catatan</h3>
+            <p id="totalNotes">0</p>
+            <button onclick="window.location='catatan.html'">Lihat Catatan →</button>
+        </div>
+    </div>
+
+    <!-- Quote Motivasi -->
+    <div class="quote-section">
+        <p id="motivationQuote">"Belajar tanpa target sama seperti berlayar tanpa arah"</p>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

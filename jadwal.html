@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner - Jadwal Kuliah</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="banner-small">
+        <div class="navbar">
+            <h2 class="logo-title">📚 Smart Study Planner</h2>
+            <ul>
+                <li><a href="index.html">🏠 DASHBOARD</a></li>
+                <li><a href="jadwal.html">📅 JADWAL</a></li>
+                <li><a href="tugas.html">✅ TUGAS</a></li>
+                <li><a href="catatan.html">📝 CATATAN</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container-page">
+        <h2>📅 Jadwal Kuliah</h2>
+        
+        <!-- Form Tambah Jadwal -->
+        <div class="form-card">
+            <h3>Tambah Jadwal Baru</h3>
+            <div class="form-group">
+                <input type="text" id="matkul" placeholder="Mata Kuliah">
+                <select id="hari">
+                    <option>Senin</option><option>Selasa</option><option>Rabu</option>
+                    <option>Kamis</option><option>Jumat</option><option>Sabtu</option>
+                </select>
+                <input type="time" id="jamMulai" placeholder="Jam Mulai">
+                <input type="time" id="jamSelesai" placeholder="Jam Selesai">
+                <input type="text" id="ruangan" placeholder="Ruangan/Dosen">
+                <button onclick="tambahJadwal()" class="btn-primary">+ Tambah Jadwal</button>
+            </div>
+        </div>
+
+        <!-- Filter Hari -->
+        <div class="filter-section">
+            <label>Filter Hari:</label>
+            <select id="filterHari" onchange="renderJadwal()">
+                <option value="semua">Semua Hari</option>
+                <option>Senin</option><option>Selasa</option><option>Rabu</option>
+                <option>Kamis</option><option>Jumat</option><option>Sabtu</option>
+            </select>
+        </div>
+
+        <!-- Tampilan Jadwal -->
+        <div id="jadwalList" class="schedule-list"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

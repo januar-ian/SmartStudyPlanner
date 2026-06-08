@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner - Manajemen Tugas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="banner-small">
+        <div class="navbar">
+            <h2 class="logo-title">📚 Smart Study Planner</h2>
+            <ul>
+                <li><a href="index.html">🏠 DASHBOARD</a></li>
+                <li><a href="jadwal.html">📅 JADWAL</a></li>
+                <li><a href="tugas.html">✅ TUGAS</a></li>
+                <li><a href="catatan.html">📝 CATATAN</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container-page">
+        <h2>✅ Manajemen Tugas</h2>
+        
+        <div class="form-card">
+            <h3>Tambah Tugas Baru</h3>
+            <div class="form-group">
+                <input type="text" id="namaTugas" placeholder="Nama Tugas">
+                <input type="text" id="mapel" placeholder="Mata Kuliah">
+                <input type="date" id="deadline">
+                <select id="prioritas">
+                    <option value="Tinggi">🔴 Tinggi</option>
+                    <option value="Sedang">🟡 Sedang</option>
+                    <option value="Rendah">🟢 Rendah</option>
+                </select>
+                <button onclick="tambahTugas()" class="btn-primary">+ Tambah Tugas</button>
+            </div>
+        </div>
+
+        <!-- Filter Tugas -->
+        <div class="filter-section">
+            <label>Filter:</label>
+            <select id="filterTugas" onchange="renderTugas()">
+                <option value="semua">Semua Tugas</option>
+                <option value="belum">Belum Selesai</option>
+                <option value="selesai">Selesai</option>
+            </select>
+        </div>
+
+        <!-- Tampilan Tugas -->
+        <div id="tugasList" class="task-list"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

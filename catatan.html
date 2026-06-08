@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner - Catatan Belajar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="banner-small">
+        <div class="navbar">
+            <h2 class="logo-title">📚 Smart Study Planner</h2>
+            <ul>
+                <li><a href="index.html">🏠 DASHBOARD</a></li>
+                <li><a href="jadwal.html">📅 JADWAL</a></li>
+                <li><a href="tugas.html">✅ TUGAS</a></li>
+                <li><a href="catatan.html">📝 CATATAN</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container-page">
+        <h2>📝 Catatan Belajar</h2>
+        
+        <div class="form-card">
+            <h3>Catatan Baru</h3>
+            <div class="form-group">
+                <input type="text" id="judulCatatan" placeholder="Judul Catatan">
+                <textarea id="isiCatatan" rows="4" placeholder="Isi catatan belajar..."></textarea>
+                <button onclick="tambahCatatan()" class="btn-primary">💾 Simpan Catatan</button>
+            </div>
+        </div>
+
+        <div id="catatanList" class="notes-list"></div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
